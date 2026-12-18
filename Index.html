@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50th Birthday Celebration | Eduardo “Jon” Monzon</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Oswald for bold biker/badge headers, Inter for clean readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Custom Fonts */
+        .font-display {
+            font-family: 'Oswald', sans-serif;
+        }
+        .font-body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Light Cream Background Texture */
+        body {
+            background-color: #f4f7f4;
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(20, 83, 45, 0.08) 0%, transparent 55%),
+                repeating-linear-gradient(45deg, rgba(20, 83, 45, 0.02) 0px, rgba(20, 83, 45, 0.02) 2px, transparent 2px, transparent 6px);
+            color: #1c2e24;
+        }
+
+        /* Brushed Metallic Gold Text Effect */
+        .text-gold-gradient {
+            background: linear-gradient(180deg, #b45309 0%, #d97706 45%, #78350f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0px 2px 12px rgba(20, 83, 45, 0.15);
+        }
+
+        /* Dark Green Text Effect */
+        .text-chrome-gradient {
+            background: linear-gradient(180deg, #14532d 0%, #166534 50%, #052e16 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Light Card Frame with Dark Green Border */
+        .metallic-card {
+            background: linear-gradient(160deg, #ffffff 0%, #f0f5f1 100%);
+            border: 2px solid #14532d;
+            box-shadow: 
+                0 25px 50px -12px rgba(5, 46, 22, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9),
+                inset 0 0 24px rgba(20, 83, 45, 0.04);
+        }
+
+        /* Checkered Flag Divider (Dark Green) */
+        .checkered-divider {
+            height: 8px;
+            background-image: 
+                linear-gradient(45deg, #14532d 25%, transparent 25%), 
+                linear-gradient(-45deg, #14532d 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #14532d 75%), 
+                linear-gradient(-45deg, transparent 75%, #14532d 75%);
+            background-size: 16px 16px;
+            background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+            opacity: 0.85;
+        }
+
+        /* Highway Dashed Road Accent (Dark Green) */
+        .road-line {
+            height: 3px;
+            background: repeating-linear-gradient(
+                to right,
+                #166534 0,
+                #166534 18px,
+                transparent 18px,
+                transparent 32px
+            );
+        }
+
+        /* Rivet corners (Dark Green) */
+        .rivet {
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background: radial-gradient(circle at 30% 30%, #4ade80, #166534 70%, #052e16);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.35);
+        }
+
+        /* Smooth Fade-in */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.7s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="font-body min-h-screen flex flex-col items-center justify-center p-4 sm:p-6 md:p-10">
+
+    <!-- Main Invitation Container -->
+    <main class="w-full max-w-2xl metallic-card rounded-2xl relative overflow-hidden animate-fade-up">
+        
+        <!-- Corner Rivets -->
+        <div class="rivet absolute top-3.5 left-3.5 z-20"></div>
+        <div class="rivet absolute top-3.5 right-3.5 z-20"></div>
+        <div class="rivet absolute bottom-3.5 left-3.5 z-20"></div>
+        <div class="rivet absolute bottom-3.5 right-3.5 z-20"></div>
+
+        <!-- Top Checkered Accent -->
+        <div class="checkered-divider w-full border-b border-green-900/20"></div>
+
+        <!-- Header / Hero Section -->
+        <header class="relative px-6 pt-10 pb-8 text-center">
+            <!-- Subtle Background Motorcycle Icon -->
+            <div class="absolute inset-0 flex items-center justify-center opacity-[0.04] pointer-events-none select-none overflow-hidden">
+                <i class="fa-solid fa-motorcycle text-[18rem] text-green-900 transform -rotate-6"></i>
+            </div>
+
+            <!-- Badge / Emblem -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-900/10 border border-green-800/40 text-green-900 text-xs font-semibold tracking-[0.2em] uppercase mb-5 shadow-inner">
+                <i class="fa-solid fa-road text-green-800"></i>
+                <span>You're Invited to Ride &amp; Celebrate</span>
+                <i class="fa-solid fa-road text-green-800"></i>
+            </div>
+
+            <!-- Title -->
+            <h2 class="font-display text-lg sm:text-xl tracking-[0.25em] uppercase text-green-900 font-bold mb-1">
+                50th Birthday Celebration
+            </h2>
+
+            <!-- Featured Motorcycle Rider Photo Frame -->
+            <div class="relative mx-auto my-5 max-w-sm sm:max-w-md rounded-2xl p-[3px] bg-gradient-to-b from-green-700 via-green-900 to-amber-600 shadow-xl shadow-green-950/20">
+                <div class="relative rounded-[13px] overflow-hidden bg-stone-100 aspect-[3/4] flex items-center justify-center">
+                    <!-- Direct Motorcycle Rider Photo (no sunlight, light & dark green theme) -->
+                    <img 
+                        id="hero-photo" 
+                        src="watermarked_img_5693902781048977430.jpg" 
+                        alt="Eduardo Jon Monzon riding a motorcycle" 
+                        class="w-full h-full object-cover"
+                        onerror="this.classList.add('hidden'); document.getElementById('photo-fallback').classList.remove('hidden');"
+                    >
+
+                    <!-- Clean Dark Fallback Placeholder (shown only if the image file is missing) -->
+                    <div id="photo-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-green-900 via-green-950 to-green-900">
+                        <svg class="w-40 h-24 text-amber-400/35 mb-3 pointer-events-none select-none" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M12 48L58 42M22 58L62 50M228 48L182 42M218 58L178 50" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="58" cy="82" r="24" stroke="currentColor" stroke-width="4"/>
+                            <circle cx="58" cy="82" r="14" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+                            <circle cx="58" cy="82" r="4" fill="currentColor"/>
+                            <circle cx="182" cy="82" r="24" stroke="currentColor" stroke-width="4"/>
+                            <circle cx="182" cy="82" r="14" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+                            <circle cx="182" cy="82" r="4" fill="currentColor"/>
+                            <path d="M58 82H106L134 52H154L182 82" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M84 82L98 54L124 44C132 41 142 42 148 48" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+                            <path d="M154 52L146 32L134 30" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M40 70C46 58 64 56 76 62L92 60" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M44 88H116L132 76" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="164" cy="46" r="5" fill="currentColor"/>
+                        </svg>
+                        <p class="font-display text-sm uppercase tracking-[0.2em] text-zinc-400">Image Not Found</p>
+                        <p class="text-xs text-zinc-500 mt-1 break-all">Place <span class="text-amber-400/90 font-mono">watermarked_img_5693902781048977430.jpg</span> in the same folder as this file.</p>
+                    </div>
+
+                    <!-- Subtle light vignette to blend into the light card theme -->
+                    <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-stone-100/50 to-transparent pointer-events-none"></div>
+                </div>
+            </div>
+
+            <!-- Honoree Name Plate -->
+            <div class="mt-4 inline-block w-full max-w-md bg-gradient-to-r from-green-950 via-green-900 to-green-950 border-y-2 border-amber-500/80 py-3 px-4 rounded-md shadow-lg">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-green-200 mb-0.5">Honoring the Milestone of</p>
+                <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-wider uppercase text-white">
+                    Eduardo <span class="text-amber-400">“Jon”</span> Monzon
+                </h1>
+            </div>
+
+            <!-- Prominent Quick Event Banner: Date, Time & Venue -->
+            <div class="mt-5 max-w-md mx-auto bg-white border border-green-800/30 rounded-xl px-4 py-3.5 shadow-sm">
+                <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm sm:text-base font-display tracking-wider uppercase">
+                    <span class="text-green-950 flex items-center gap-1.5 font-bold">
+                        <i class="fa-regular fa-calendar text-green-800"></i>
+                        January 30, 2027
+                    </span>
+                    <span class="text-green-800/40 hidden sm:inline">•</span>
+                    <span class="text-amber-700 font-bold flex items-center gap-1.5">
+                        <i class="fa-regular fa-clock"></i>
+                        5:00 PM
+                    </span>
+                </div>
+                <p class="mt-1.5 text-xs sm:text-sm text-green-900/80 flex items-center justify-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-location-dot text-green-800"></i>
+                    <span>Peregrino Compound, front of Alfamart Tabon 1</span>
+                </p>
+            </div>
+
+            <!-- Tagline -->
+            <p class="mt-5 text-sm sm:text-base text-green-950/75 max-w-md mx-auto leading-relaxed">
+                50 years on the open road! Gear up and join us for good food, great company, and an unforgettable night celebrating half a century.
+            </p>
+        </header>
+
+        <!-- Highway Divider -->
+        <div class="px-6">
+            <div class="road-line w-full opacity-70"></div>
+        </div>
+
+        <!-- Countdown Timer Section -->
+        <section class="px-6 py-7 text-center">
+            <h3 class="font-display text-xs sm:text-sm uppercase tracking-[0.25em] text-green-900 font-bold mb-4 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-gauge-high text-green-800"></i>
+                <span>Countdown to Engine Start</span>
+            </h3>
+            <div id="countdown" class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto">
+                <div class="bg-green-900 border border-green-950 rounded-xl p-3 shadow-md">
+                    <div id="days" class="font-display text-2xl sm:text-4xl font-bold text-white">--</div>
+                    <div class="text-[10px] sm:text-xs uppercase tracking-widest text-green-200 mt-1">Days</div>
+                </div>
+                <div class="bg-green-900 border border-green-950 rounded-xl p-3 shadow-md">
+                    <div id="hours" class="font-display text-2xl sm:text-4xl font-bold text-white">--</div>
+                    <div class="text-[10px] sm:text-xs uppercase tracking-widest text-green-200 mt-1">Hours</div>
+                </div>
+                <div class="bg-green-900 border border-green-950 rounded-xl p-3 shadow-md">
+                    <div id="minutes" class="font-display text-2xl sm:text-4xl font-bold text-white">--</div>
+                    <div class="text-[10px] sm:text-xs uppercase tracking-widest text-green-200 mt-1">Mins</div>
+                </div>
+                <div class="bg-green-950 border border-green-900 rounded-xl p-3 shadow-md">
+                    <div id="seconds" class="font-display text-2xl sm:text-4xl font-bold text-amber-400">--</div>
+                    <div class="text-[10px] sm:text-xs uppercase tracking-widest text-green-200 mt-1">Secs</div>
+                </div>
+            </div>
+            <p id="countdown-message" class="hidden mt-3 font-display text-lg text-green-900 font-bold tracking-wide uppercase">
+                It's Time to Celebrate! See You There!
+            </p>
+        </section>
+
+        <!-- Event Details Grid -->
+        <section class="px-6 pb-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                
+                <!-- When Card -->
+                <div class="bg-white border border-green-800/25 rounded-xl p-5 flex items-start gap-4 hover:border-green-700/60 shadow-sm transition-colors">
+                    <div class="w-11 h-11 rounded-lg bg-green-900 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-regular fa-calendar-check text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.2em] text-green-800/70 font-semibold">Date &amp; Time</p>
+                        <p class="font-display text-xl text-green-950 tracking-wide mt-0.5 font-bold">January 30, 2027</p>
+                        <p class="text-sm text-amber-700 font-semibold mt-0.5">
+                            <i class="fa-regular fa-clock mr-1"></i>5:00 PM Onwards
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Where Card -->
+                <div class="bg-white border border-green-800/25 rounded-xl p-5 flex items-start gap-4 hover:border-green-700/60 shadow-sm transition-colors">
+                    <div class="w-11 h-11 rounded-lg bg-green-900 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-location-dot text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.2em] text-green-800/70 font-semibold">Location</p>
+                        <p class="font-display text-xl text-green-950 tracking-wide mt-0.5 leading-tight font-bold">Peregrino Compound</p>
+                        <p class="text-sm text-green-900/80 mt-1">In front of Alfamart Tabon 1</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <!-- RSVP Button -->
+                <button onclick="openRsvpModal()" class="flex-1 bg-gradient-to-r from-green-950 via-green-900 to-green-950 hover:from-green-900 hover:to-green-800 text-white font-display font-bold text-lg tracking-wider uppercase py-3.5 px-6 rounded-xl shadow-lg shadow-green-950/25 flex items-center justify-center gap-2 transition-all transform active:scale-[0.98] cursor-pointer">
+                    <i class="fa-solid fa-motorcycle text-amber-400"></i>
+                    <span>Confirm Attendance (RSVP)</span>
+                </button>
+            </div>
+
+            <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <!-- Copy Address Button -->
+                <button onclick="copyAddress()" id="copy-btn" class="bg-white hover:bg-green-50 border border-green-800/40 text-green-950 font-semibold text-sm py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.98] cursor-pointer shadow-sm">
+                    <i class="fa-regular fa-copy text-green-800"></i>
+                    <span>Copy Address</span>
+                </button>
+
+                <!-- Open in Maps Link -->
+                <a href="https://www.google.com/maps/search/?api=1&query=Peregrino+Compound+Alfamart+Tabon+1+Kawit+Cavite" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-green-50 border border-green-800/40 text-green-950 font-semibold text-sm py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.98] shadow-sm">
+                    <i class="fa-solid fa-map-location-dot text-green-800"></i>
+                    <span>Open in Maps</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-green-950 border-t border-green-900 px-6 py-4 text-center">
+            <p class="text-xs text-green-100/90 tracking-wide">
+                <i class="fa-solid fa-helmet-safety text-amber-400 mr-1"></i>
+                Come hungry, ride safe, and let's celebrate Jon at 50!
+            </p>
+        </footer>
+
+        <!-- Bottom Checkered Accent -->
+        <div class="checkered-divider w-full border-t border-green-900/20"></div>
+    </main>
+
+    <!-- RSVP Modal -->
+    <div id="rsvp-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-green-950/75 backdrop-blur-sm">
+        <div class="metallic-card rounded-2xl w-full max-w-md p-6 relative animate-fade-up">
+            <!-- Close Button -->
+            <button onclick="closeRsvpModal()" class="absolute top-4 right-4 text-green-900 hover:text-green-950 w-8 h-8 flex items-center justify-center rounded-full bg-green-900/10 cursor-pointer" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center mb-5">
+                <div class="w-12 h-12 rounded-full bg-green-900 text-amber-400 flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-flag-checkered text-xl"></i>
+                </div>
+                <h3 class="font-display text-2xl font-bold uppercase tracking-wider text-green-950">RSVP for Jon's 50th</h3>
+                <p class="text-xs text-green-900/75 mt-1">Let us know if you're rolling in on January 30!</p>
+            </div>
+
+            <!-- Form -->
+            <form id="rsvp-form" onsubmit="submitRsvp(event)" class="space-y-4">
+                <div>
+                    <label for="guest-name" class="block text-xs uppercase tracking-wider text-green-950 font-semibold mb-1.5">Your Name</label>
+                    <input type="text" id="guest-name" required placeholder="e.g., Juan Dela Cruz" class="w-full bg-white border border-green-800/30 rounded-lg px-3.5 py-2.5 text-sm text-green-950 placeholder-green-900/40 focus:outline-none focus:border-green-800">
+                </div>
+
+                <div>
+                    <label for="guest-status" class="block text-xs uppercase tracking-wider text-green-950 font-semibold mb-1.5">Will you be attending?</label>
+                    <select id="guest-status" class="w-full bg-white border border-green-800/30 rounded-lg px-3.5 py-2.5 text-sm text-green-950 focus:outline-none focus:border-green-800">
+                        <option value="attending">Yes, I'm riding in!</option>
+                        <option value="maybe">Tentative / Will try</option>
+                        <option value="declining">Sorry, can't make it</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="guest-count" class="block text-xs uppercase tracking-wider text-green-950 font-semibold mb-1.5">Number of Guests</label>
+                    <input type="number" id="guest-count" min="1" max="10" value="1" class="w-full bg-white border border-green-800/30 rounded-lg px-3.5 py-2.5 text-sm text-green-950 focus:outline-none focus:border-green-800">
+                </div>
+
+                <button type="submit" class="w-full bg-green-900 hover:bg-green-800 text-white font-display font-bold text-base tracking-wider uppercase py-3 rounded-xl transition-colors cursor-pointer mt-2">
+                    Submit RSVP
+                </button>
+            </form>
+
+            <!-- Success Message (hidden initially) -->
+            <div id="rsvp-success" class="hidden text-center py-6">
+                <i class="fa-solid fa-circle-check text-5xl text-green-700 mb-3"></i>
+                <h4 class="font-display text-2xl font-bold text-green-950 uppercase tracking-wide">You're on the list!</h4>
+                <p id="rsvp-success-text" class="text-sm text-green-900/80 mt-2"></p>
+                <button onclick="closeRsvpModal()" class="mt-5 px-6 py-2.5 bg-green-900 hover:bg-green-800 text-white text-sm font-semibold rounded-lg cursor-pointer">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 bg-green-950 border border-amber-500/60 text-white text-sm px-5 py-2.5 rounded-full shadow-2xl flex items-center gap-2 opacity-0 pointer-events-none transition-opacity duration-300 z-50">
+        <i class="fa-solid fa-check text-amber-400"></i>
+        <span id="toast-text">Address copied to clipboard!</span>
+    </div>
+
+    <script>
+        // --- Countdown Timer Logic ---
+        const targetDate = new Date('January 30, 2027 17:00:00').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance < 0) {
+                document.getElementById('countdown').classList.add('hidden');
+                document.getElementById('countdown-message').classList.remove('hidden');
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        // Start timer immediately and update every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // --- Toast Helper ---
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = message;
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none');
+            }, 3000);
+        }
+
+        // --- Copy Address Logic (iFrame safe) ---
+        function copyAddress() {
+            const address = "Peregrino Compound (In front of Alfamart Tabon 1)";
+            const tempInput = document.createElement('textarea');
+            tempInput.value = address;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Address copied to clipboard!');
+            } catch (err) {
+                showToast('Could not copy address.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // --- RSVP Modal Logic ---
+        function openRsvpModal() {
+            const modal = document.getElementById('rsvp-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            // Reset form view
+            document.getElementById('rsvp-form').classList.remove('hidden');
+            document.getElementById('rsvp-success').classList.add('hidden');
+        }
+
+        function closeRsvpModal() {
+            const modal = document.getElementById('rsvp-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitRsvp(event) {
+            event.preventDefault();
+            const name = document.getElementById('guest-name').value.trim();
+            const status = document.getElementById('guest-status').value;
+            const count = document.getElementById('guest-count').value;
+
+            const successText = document.getElementById('rsvp-success-text');
+            if (status === 'attending') {
+                successText.textContent = `Thanks, ${name}! We've noted ${count} guest(s). See you on Jan 30 at 5:00 PM!`;
+            } else if (status === 'maybe') {
+                successText.textContent = `Thanks for letting us know, ${name}. Hope you can make it!`;
+            } else {
+                successText.textContent = `We'll miss you, ${name}! Thanks for responding.`;
+            }
+
+            document.getElementById('rsvp-form').classList.add('hidden');
+            document.getElementById('rsvp-success').classList.remove('hidden');
+            document.getElementById('rsvp-form').reset();
+        }
+    </script>
+</body>
+</html>
